@@ -1,0 +1,96 @@
+/* src/pages/Confirmation/Confirmation.css */
+
+.confirmation-page-container {
+    padding: var(--spacing-lg) 5%;
+    min-height: calc(100vh - 150px);
+    background-color: var(--background-color);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.confirmation-card {
+    background-color: var(--card-background);
+    max-width: 650px;
+    width: 100%;
+    padding: 40px;
+    margin-top: 50px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.icon-success {
+    color: var(--success-color, #4CAF50); /* Use a bright green for success */
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.confirmation-card h1 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.subtitle-success {
+    color: var(--text-color-muted);
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+}
+
+.summary-box {
+    background-color: var(--input-background);
+    border-radius: var(--border-radius-sm);
+    padding: 20px;
+    margin-bottom: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.05);
+    color: var(--text-color-light);
+}
+
+.summary-row:last-child {
+    border-bottom: none;
+}
+
+.summary-row strong {
+    font-weight: 600;
+}
+
+.summary-row.primary {
+    font-size: 1.2rem;
+    color: var(--primary-color-light);
+    border-top: 2px solid var(--primary-color);
+    padding-top: 15px;
+    margin-top: 5px;
+}
+
+.summary-row.primary strong {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.closing-message {
+    margin-bottom: 40px;
+    color: var(--text-color-muted);
+    line-height: 1.5;
+}
+
+.confirmation-actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Ensure buttons are styled correctly using global classes */
+.confirmation-actions .btn-primary,
+.confirmation-actions .btn-secondary {
+    padding: 12px 25px;
+    text-decoration: none;
+}

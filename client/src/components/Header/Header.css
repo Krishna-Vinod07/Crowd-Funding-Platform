@@ -1,0 +1,173 @@
+/* src/components/Header/Header.css */
+
+.header {
+    background-color: var(--primary-color-dark); /* Using your primary dark color */
+    color: white;
+    padding: 15px 40px; /* Adjusted padding for better spacing */
+    display: flex; /* Use flexbox for horizontal alignment */
+    justify-content: space-between; /* Distribute items with space between */
+    align-items: center; /* Vertically center items */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky; /* Makes the header stick to the top */
+    top: 0;
+    z-index: 1000; /* Ensure header is above other content */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo-icon {
+    margin-right: 10px;
+    color: var(--highlight-color); /* Assuming you have a highlight color */
+}
+
+.nav {
+    display: flex; /* Use flexbox for navigation links */
+    gap: 30px; /* Space between navigation items */
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav a:hover {
+    color: var(--primary-color-light); /* Lighter shade on hover */
+}
+
+/* --- Login/Sign Up Button (when not logged in) --- */
+.header .btn-primary {
+    /* Ensure the button maintains its styling from global.css or specific button styles */
+    /* If you have specific button styling, make sure it applies here */
+    padding: 10px 20px;
+    background-color: var(--highlight-color); /* Blue button */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none; /* Important for Link component */
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.header .btn-primary:hover {
+    background-color: var(--highlight-color-dark); /* Darker blue on hover */
+}
+
+
+/* --- User Menu and Dropdown Styles (Logged In State) --- */
+
+.user-menu {
+    position: relative; 
+    display: flex; 
+    align-items: center; 
+    margin-left: 20px; 
+}
+
+.user-icon-btn {
+    background: none;
+    border: none;
+    /* User icon color is white for visibility on the dark background */
+    color: white; 
+    font-size: 1.8rem; 
+    cursor: pointer;
+    padding: 0;
+    display: flex; 
+    align-items: center;
+    transition: color 0.2s;
+}
+
+.user-icon-btn:hover {
+    color: var(--primary-color-light); 
+}
+
+.dropdown-content {
+    position: absolute;
+    top: 100%; 
+    right: 0; 
+    background-color: white; /* This should remain white for contrast */
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 100; 
+    border-radius: 6px;
+    overflow: hidden;
+    padding: 5px 0;
+    margin-top: 10px; 
+}
+
+.dropdown-item {
+    /* 🎯 UPDATED FIX: Ensure strong visibility on the white background */
+    color: darkblue; /* Changed to darkblue as requested */
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+    cursor: pointer;
+    font-size: 0.95rem;
+    background: none;
+    border: none;
+    width: 100%;
+    text-align: left;
+    transition: background-color 0.2s;
+}
+
+.dropdown-item i {
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+
+.dropdown-item:hover {
+    background-color: #f1f1f1;
+}
+
+.profile-name {
+    font-weight: bold;
+    /* Standardizing border color for better visibility and consistency */
+    border-bottom: 1px solid #eee; 
+    margin-bottom: 5px;
+    pointer-events: none; 
+    cursor: default;
+}
+
+.logout-btn {
+    /* Keep logout distinctly red for attention */
+    color: #e74c3c; 
+}
+
+.logout-btn:hover {
+    background-color: #faeaea;
+}
+
+/* Responsive adjustments if needed for smaller screens */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column; /* Stack items vertically on small screens */
+        padding: 15px 20px;
+    }
+
+    .nav {
+        margin-top: 15px;
+        margin-bottom: 15px;
+        flex-direction: column; /* Stack nav links vertically */
+        gap: 10px;
+        text-align: center;
+    }
+
+    .user-menu {
+        margin-left: 0; /* Remove left margin for centered look */
+        margin-top: 10px;
+    }
+
+    .dropdown-content {
+        left: 50%; /* Center dropdown on small screens */
+        transform: translateX(-50%);
+        right: auto; /* Override right:0 */
+    }
+}

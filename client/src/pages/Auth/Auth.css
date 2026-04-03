@@ -1,0 +1,111 @@
+/* src/pages/Auth/Auth.css */
+
+.auth-page-container {
+    padding: 0 5%;
+    min-height: calc(100vh - 150px);
+    background-color: var(--background-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.auth-content-wrapper {
+    flex-grow: 1; /* Pushes the footer down */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+}
+
+.auth-form {
+    background-color: var(--card-background);
+    max-width: 450px;
+    width: 100%;
+    padding: 40px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.auth-form h2 {
+    font-size: 2rem;
+    color: var(--primary-color-light);
+    margin-bottom: 5px;
+}
+
+.auth-form .subtitle {
+    color: var(--text-color-muted);
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: var(--text-color-light);
+    font-size: 0.95rem;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--border-radius-sm);
+    background-color: var(--input-background);
+    color: var(--text-color-light);
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.auth-form input:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 0 1px var(--primary-color);
+}
+
+.auth-button {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+.forgot-password-link {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.forgot-password-link a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.auth-footer-link {
+    margin-top: 30px;
+    color: var(--text-color-muted);
+}
+
+.auth-footer-link a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.error-alert {
+    background-color: #e5393520;
+    color: #e53935;
+    padding: 10px;
+    border-radius: var(--border-radius-sm);
+    margin-bottom: 20px;
+    border: 1px solid #e5393550;
+    text-align: center;
+}

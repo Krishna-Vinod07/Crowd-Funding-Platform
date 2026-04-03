@@ -1,0 +1,84 @@
+/* src/components/Footer/Footer.css */
+.footer {
+    background-color: var(--card-background);
+    color: var(--text-color-muted);
+    padding: 3rem 5%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    text-align: left;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-branding .logo {
+    margin-bottom: 15px;
+    color: var(--text-color-light);
+}
+
+.footer-col h4 {
+    color: var(--text-color-light);
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul a {
+    color: var(--text-color-muted);
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.footer-col ul a:hover {
+    color: var(--primary-color);
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.social-links a {
+    font-size: 1.2rem;
+    width: 40px;
+    height: 40px;
+    background-color: #2c448d;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color-light);
+    transition: background-color 0.3s;
+}
+
+.social-links a:hover {
+    background-color: var(--primary-color);
+}
+
+/* Responsive adjustments for Footer */
+@media (max-width: 768px) {
+    .footer {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-branding {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-branding {
+        grid-column: span 1;
+    }
+}

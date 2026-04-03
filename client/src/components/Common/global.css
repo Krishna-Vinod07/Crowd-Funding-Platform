@@ -1,0 +1,79 @@
+/* src/components/Common/global.css */
+
+/* --- Global Variables & Resets --- */
+:root {
+    --primary-color: #3b82f6; /* Bright Blue */
+    --secondary-color: #1e3a8a; /* Dark Blue for card/section background */
+    --background-color: #0c1a40; /* Deepest Blue Background */
+    --card-background: #142a60; /* Slightly lighter dark blue for campaign cards */
+    --text-color-light: #f3f4f6;
+    --text-color-muted: #9ca3af;
+    --success-color: #10b981;
+    --border-radius: 8px;
+    --spacing-lg: 4rem;
+    --spacing-md: 2rem;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color-light);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-color-light);
+}
+
+/* --- Button Utility Classes --- */
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-primary:hover {
+    background-color: #2563eb;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--primary-color);
+    padding: 12px 25px;
+    border: 2px solid var(--primary-color);
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: var(--text-color-muted);
+    margin-bottom: var(--spacing-md);
+}

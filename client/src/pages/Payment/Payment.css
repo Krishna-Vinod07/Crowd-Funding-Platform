@@ -1,0 +1,180 @@
+/* src/pages/Payment/Payment.css */
+
+.payment-page-container {
+    padding: var(--spacing-lg) 5%;
+    min-height: calc(100vh - 150px);
+    background-color: var(--background-color);
+}
+
+.payment-gateway {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.payment-gateway h2 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    color: var(--text-color-light);
+}
+
+.payment-content-wrapper {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* --- Order Summary Card --- */
+.order-summary-card {
+    flex: 1;
+    min-width: 300px;
+    background-color: var(--card-background);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    position: sticky; /* Keeps summary visible on scroll on desktop */
+    top: 30px;
+}
+
+.order-summary-card h3 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 15px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    color: var(--text-color-muted);
+}
+
+.summary-item strong {
+    color: var(--text-color-light);
+    font-weight: 500;
+    max-width: 60%;
+    text-align: right;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 2px solid var(--primary-color-light);
+    color: var(--text-color-light);
+}
+
+.security-note {
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    padding: 15px;
+    background-color: rgba(var(--primary-rgb), 0.1);
+    border-radius: var(--border-radius);
+    color: var(--text-color-muted);
+    font-size: 0.9rem;
+}
+
+.security-note i {
+    color: var(--primary-color);
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+
+
+/* --- Payment Form --- */
+.payment-form {
+    flex: 2;
+    min-width: 500px;
+    background-color: var(--card-background);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.payment-form h3 {
+    font-size: 1.5rem;
+    color: var(--text-color-light);
+    margin-bottom: 20px;
+}
+
+.payment-methods {
+    margin-bottom: 30px;
+}
+
+.payment-methods i {
+    font-size: 2.5rem;
+    margin-right: 10px;
+    color: var(--text-color-muted);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: var(--text-color-light);
+    font-size: 0.95rem;
+}
+
+.payment-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--border-radius-sm);
+    background-color: var(--input-background);
+    color: var(--text-color-light);
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.payment-button {
+    width: 100%;
+    margin-top: 30px;
+    padding: 15px;
+    font-size: 1.1rem;
+}
+
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 900px) {
+    .payment-content-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .order-summary-card,
+    .payment-form {
+        min-width: unset;
+        width: 100%;
+        max-width: 100%;
+        flex: none;
+    }
+    
+    .order-summary-card {
+        position: relative; /* Remove sticky position on mobile */
+        top: unset;
+    }
+}

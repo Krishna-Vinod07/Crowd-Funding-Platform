@@ -1,0 +1,134 @@
+/* src/pages/UserProfile/UserProfile.css */
+
+.user-profile-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    color: white; /* Match the dark theme */
+    min-height: 70vh;
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.profile-avatar {
+    font-size: 4rem;
+    color: var(--highlight-color); /* Use your primary/highlight color */
+    display: block;
+    margin-bottom: 10px;
+}
+
+.profile-header h1 {
+    font-size: 2.5rem;
+    margin: 10px 0 5px 0;
+}
+
+.profile-email {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.1rem;
+}
+
+/* Dashboard Grid Layout */
+.dashboard-grid {
+    display: grid;
+    /* Responsive grid: two columns on large screens, one on small */
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+    gap: 30px;
+}
+
+.dashboard-card {
+    background-color: var(--primary-color-dark); /* Darker shade than the background */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.dashboard-card h2 {
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--highlight-color);
+    padding-bottom: 10px;
+}
+
+.dashboard-card h2 i {
+    margin-right: 10px;
+    color: var(--highlight-color);
+}
+
+.dashboard-card ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.dashboard-card ul li {
+    padding: 10px 0;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.dashboard-card ul li:last-child {
+    border-bottom: none; /* Remove border from the last item */
+}
+
+.dashboard-card ul li a {
+    color: var(--primary-color-light); /* Light color for links */
+    text-decoration: none;
+}
+
+.dashboard-card ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Account Details Specifics */
+.account-details p {
+    margin: 10px 0;
+    font-size: 1rem;
+}
+
+.account-details button {
+    margin-top: 15px;
+    margin-right: 10px;
+    padding: 8px 15px;
+}
+
+/* Ensure global button styles are respected or defined here */
+/* (Assuming btn-small-secondary and btn-small-danger are defined elsewhere or need definition) */
+
+/* Placeholder definitions for missing buttons based on context */
+.btn-small-secondary {
+    background: none;
+    color: var(--highlight-color);
+    border: 1px solid var(--highlight-color);
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.btn-small-secondary:hover {
+    background-color: var(--highlight-color);
+    color: white;
+}
+
+.btn-small-danger {
+    background: none;
+    color: #e74c3c; 
+    border: 1px solid #e74c3c;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.btn-small-danger:hover {
+    background-color: #e74c3c;
+    color: white;
+}

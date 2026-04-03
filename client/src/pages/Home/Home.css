@@ -1,0 +1,272 @@
+/* src/pages/Home/Home.css */
+
+/* --- General Section Styles --- */
+.cause-section, 
+.campaign-section, 
+.about-section, 
+.impact-section {
+    padding: var(--spacing-lg) 5%;
+    text-align: center;
+}
+h2 {
+    color: var(--text-color-light);
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+.subtitle {
+    color: var(--text-color-muted);
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-md);
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    position: relative;
+    padding: 10rem 5% 5rem;
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-position: center center;
+    color: white; 
+    /* FIX: Use Flexbox for correct layout */
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 1200px; 
+    text-align: left; 
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 15px; 
+    margin-bottom: 5rem; 
+}
+
+/* FIX: Hero Stats */
+.hero-stats {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-around; 
+    padding-top: 2rem; 
+    border-top: 1px solid rgba(255, 255, 255, 0.1); 
+    margin-top: 50px;
+}
+
+.hero-stats .stat {
+    text-align: center; 
+    padding: 0 20px;
+}
+
+.hero-stats .stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color); 
+    display: block;
+}
+
+.hero-stats .stat-label {
+    font-size: 1rem;
+    color: var(--text-color-muted);
+    display: block;
+}
+
+
+/* --- Cause Section --- */
+.cause-section {
+    background-color: var(--background-color); 
+}
+
+.cause-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 30px; 
+    margin-top: var(--spacing-md);
+    max-width: 1200px; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cause-card {
+    background-color: var(--card-background);
+    padding: 30px 20px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex; 
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 250px; 
+}
+
+.cause-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.cause-card .icon-circle {
+    background-color: rgba(var(--primary-rgb), 0.1); 
+    border-radius: 50%;
+    width: 80px; 
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    box-shadow: 0 0 0 5px rgba(var(--primary-rgb), 0.05); 
+}
+
+/* Icon styling for Font Awesome */
+.cause-card .icon-circle i {
+    font-size: 35px;
+    color: var(--primary-color); 
+}
+
+.cause-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+    color: var(--text-color-light); 
+}
+
+.cause-card p {
+    font-size: 1rem;
+    color: var(--text-color-muted);
+    line-height: 1.5;
+}
+
+
+/* --- Campaigns Section --- */
+.campaign-section {
+    background-color: var(--background-color);
+    padding-bottom: var(--spacing-lg);
+}
+
+/* FIX: Campaigns Grid alignment */
+.campaign-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: var(--spacing-md);
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* --- About Section --- */
+.about-section {
+    background-color: var(--secondary-color);
+    padding-bottom: var(--spacing-lg);
+}
+
+.about-intro {
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    color: var(--text-color-muted);
+    font-size: 1.15rem;
+    line-height: 1.6;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-card {
+    background-color: var(--card-background);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.about-card .icon-circle {
+    background: none; /* Icons in about section don't need a background */
+    box-shadow: none;
+    margin-bottom: 15px;
+}
+
+.about-card .icon-circle i {
+    font-size: 40px;
+    color: var(--primary-color);
+}
+
+.about-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: var(--text-color-light);
+}
+
+.about-card p {
+    color: var(--text-color-muted);
+}
+
+
+/* --- Impact Section --- */
+.impact-section {
+    background-color: var(--background-color);
+    padding-bottom: 5rem;
+}
+
+/* FIX: Impact Grid alignment */
+.impact-grid {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.impact-section .stat {
+    text-align: center;
+}
+
+.impact-section .stat-number {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--primary-color); 
+    display: block;
+}
+
+.impact-section .stat-label {
+    font-size: 1.1rem;
+    color: var(--text-color-muted);
+    display: block;
+    margin-top: 5px;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    .hero-actions {
+        flex-direction: column;
+    }
+    .hero-stats, .impact-grid {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .cause-grid, .campaign-grid, .about-grid {
+        grid-template-columns: 1fr;
+    }
+}

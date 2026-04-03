@@ -1,0 +1,244 @@
+/* src/pages/CampaignDetail/CampaignDetail.css */
+
+/* --- Page Structure --- */
+.campaign-detail-page {
+    background-color: var(--background-color, #1a2542); /* Default dark blue background */
+    color: var(--text-color-light, #ffffff);
+}
+
+.detail-hero {
+    /* Uses a slightly different background or a deeper shade for the header area */
+    background-color: var(--secondary-color, #131a34); 
+    padding: 3rem 5%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.detail-hero-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.detail-hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    line-height: 1.2;
+    color: var(--text-color-light, #ffffff);
+}
+
+.owner-info {
+    color: var(--text-color-muted, #a0a8b9);
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+/* Style for the Category Tag */
+.detail-category {
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: var(--border-radius-sm, 5px);
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: white;
+    background-color: var(--primary-color, #3498db); /* Default Blue */
+    margin-bottom: 15px;
+}
+
+/* Category Specific Colors */
+.detail-category.medical { background-color: #e53935; } 
+.detail-category.education { background-color: #1e88e5; }
+.detail-category.business { background-color: #43a047; }
+.detail-category.social { background-color: #6d4c41; }
+
+
+/* --- Main Content Layout (Two Columns) --- */
+.detail-main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 5%;
+    display: flex;
+    gap: 40px;
+    align-items: flex-start; /* Aligns content to the top */
+}
+
+.detail-left-column {
+    flex: 2; /* Takes up 2/3 of the space */
+    min-width: 0;
+}
+
+.detail-right-column {
+    flex: 1; /* Takes up 1/3 of the space */
+    position: sticky; /* Keep the donation widget in view */
+    top: 30px; 
+    min-width: 300px;
+    max-width: 350px;
+}
+
+
+/* --- Left Column: Story/Updates --- */
+.image-container {
+    margin-bottom: 30px;
+    border-radius: var(--border-radius, 10px);
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-height: 450px;
+    object-fit: cover;
+}
+
+.campaign-story, .campaign-updates {
+    background-color: var(--card-background, #1f2a4a); /* Darker card background */
+    padding: 30px;
+    border-radius: var(--border-radius, 10px);
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.campaign-story h2, .campaign-updates h2 {
+    color: var(--primary-color, #4a90e2);
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Rich content styling for longDescription */
+.campaign-story p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+    color: var(--text-color-muted, #a0a8b9);
+}
+.campaign-story h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+    color: var(--text-color-light, #ffffff);
+}
+.campaign-story ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+    color: var(--text-color-muted, #a0a8b9);
+}
+.campaign-story li {
+    margin-bottom: 8px;
+}
+
+/* Updates Section Styling */
+.update-item {
+    border-left: 3px solid var(--primary-color, #4a90e2);
+    padding: 10px 15px 10px 20px;
+    margin-bottom: 15px;
+    background-color: rgba(74, 144, 226, 0.05); /* Very light primary color tint */
+    border-radius: 0 var(--border-radius-sm, 5px) var(--border-radius-sm, 5px) 0;
+}
+
+.update-date {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary-color-light, #7bb0e9);
+    margin-bottom: 5px;
+}
+
+
+/* --- Right Column: Progress & Donation Widget --- */
+.progress-widget, .share-widget {
+    background-color: var(--card-background, #1f2a4a);
+    padding: 25px;
+    border-radius: var(--border-radius, 10px);
+    margin-bottom: 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    text-align: left;
+}
+
+/* Progress Bar */
+.progress-bar-detail-bg {
+    height: 10px;
+    background-color: var(--input-background, #2c3a5e);
+    border-radius: 5px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.progress-bar-detail {
+    height: 100%;
+    background-color: var(--primary-color, #4a90e2);
+    transition: width 0.5s ease-in-out;
+}
+
+.progress-text {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: var(--text-color-light, #ffffff);
+}
+
+.donors-count, .remaining-info {
+    font-size: 1rem;
+    color: var(--text-color-muted, #a0a8b9);
+    margin-bottom: 15px;
+}
+
+.donors-count i, .remaining-info i {
+    color: var(--primary-color, #4a90e2);
+    margin-right: 5px;
+}
+
+.donate-detail-button {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    /* Uses the global btn-primary styles */
+}
+
+/* Share Widget */
+.share-widget h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: var(--text-color-light, #ffffff);
+    text-align: center;
+}
+
+.social-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.social-btn {
+    flex: 1;
+    padding: 10px 5px;
+    border: none;
+    border-radius: var(--border-radius-sm, 5px);
+    color: white;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.social-btn.facebook { background-color: #3b5998; }
+.social-btn.twitter { background-color: #1da1f2; }
+.social-btn.email { background-color: #dd4b39; }
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 992px) {
+    .detail-hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .detail-main-content {
+        flex-direction: column; /* Stacks columns vertically */
+        padding: 20px 5%;
+    }
+
+    .detail-right-column {
+        position: static; /* Removes sticky position on smaller screens */
+        max-width: 100%;
+        width: 100%;
+    }
+}

@@ -1,0 +1,161 @@
+/* src/pages/Donation/Donation.css */
+
+.donation-page-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.donation-content-wrapper {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Align to the top, not center vertically */
+    padding: 6rem 5% 4rem; /* Top padding for header clearance */
+    background-color: var(--background-color);
+}
+
+.donation-form {
+    background-color: var(--card-background); /* Darker blue background for form */
+    padding: 40px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 650px; /* Max width for readability */
+    color: var(--text-color-light);
+}
+
+.donation-form h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.donation-form .subtitle {
+    color: var(--text-color-muted);
+    margin-bottom: 30px;
+    display: block;
+}
+
+.donation-form h3 {
+    font-size: 1.5rem;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    border-left: 4px solid var(--primary-color);
+    padding-left: 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+/* Red asterisk for required fields */
+.form-group.required label::after {
+    content: '*';
+    color: #ef4444; /* Red color */
+    margin-left: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #374151;
+    border-radius: 4px;
+    background-color: #1e293b; /* Darker input background */
+    color: var(--text-color-light);
+    transition: border-color 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Inline form groups (e.g., Name and Email) */
+.form-group-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group-row > .form-group {
+    flex: 1;
+}
+
+/* Radio buttons for donation type */
+.radio-group label {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 25px;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+.radio-group input[type="radio"] {
+    margin-right: 8px;
+    width: auto;
+}
+
+/* Checkbox styling */
+.checkbox-label {
+    display: flex !important;
+    align-items: center;
+    font-weight: normal !important;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+}
+
+/* Conditional Address Field Animation */
+.transition-in {
+    opacity: 1;
+    max-height: 500px;
+    transition: opacity 0.5s ease-out, max-height 0.5s ease-out;
+}
+
+.form-divider {
+    border: 0;
+    height: 1px;
+    background-color: #374151;
+    margin: 30px 0;
+}
+
+.donate-button {
+    width: 100%;
+    justify-content: center;
+    font-size: 1.1rem;
+    padding: 15px;
+}
+
+.security-note {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 0.85rem;
+    color: var(--text-color-muted);
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .donation-form {
+        padding: 30px 20px;
+    }
+
+    .form-group-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
